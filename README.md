@@ -1,6 +1,6 @@
 # guogeng-lo.github.io
 
-羅國耕的作品集：https://guogeng-lo.github.io
+guogeng-lo的作品集：https://guogeng-lo.github.io
 
 這個repo除了網站本身，也是一套讓AI照規則新增作品頁的做法：
 

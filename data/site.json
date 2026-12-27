@@ -1,8 +1,8 @@
 {
-  "name": "羅國耕",
-  "name_en": "Guo-Geng Lo",
+  "name": "guogeng-lo",
+  "name_en": "guogeng-lo",
   "tagline": "做出來不算，\n驗證過才算。",
-  "intro": "大同大學資工系三年級。這裡放的作品都會寫清楚要解決什麼問題、哪些是我負責的、怎麼驗證的，還沒做到的也照實寫。",
+  "intro": "這裡放的作品都會寫清楚要解決什麼問題、哪些是我負責的、怎麼驗證的，還沒做到的也照實寫。",
   "base_url": "https://guogeng-lo.github.io",
   "repo_url": "https://github.com/guogeng-lo/guogeng-lo.github.io",
   "links": [

@@ -1,5 +1,14 @@
 # 修改紀錄
 
+## 2026-12-27 修改：網站署名、首頁開場
+- data/site.json、templates/home.html、LICENSE、README.md、AGENTS.md：署名統一用帳號名稱guogeng-lo，首頁大標題改成「作品集」，自我介紹縮短
+- AGENTS.md第8節的個資規則加上不放真實姓名、學校、系級
+- 重新產生index.html和4個作品頁；作品內容、狀態、授權都沒有動
+- validate.py結果：錯誤0個、警告0個；tests/test_validate.py共33個情境全部通過
+- 需要人工確認：首頁大標題的新版面
+- 依使用者指示調整：第11節改模板要先問，這次是使用者要求統一署名，模板只改大標題那一行
+- 誰做的：Claude依使用者的要求修改
+
 ## 2026-11-06 修改：validate.py、build.py、tests、last-train
 - 交件前另一個AI審查找到三個問題，照著修：
   - validate.py跳過所有底線開頭的JSON，草稿可以用`_unreleased.json`這種檔名藏在data/works/：改成只有_template.json例外，其他底線檔名報錯；tests加一個情境
@@ -79,7 +88,7 @@
 
 ## 2026-11-06 修改：網站頁尾、LICENSE
 - 新增LICENSE：著作權所有，未經同意不得重製或使用；標明出處的第三方內容依原本的授權
-- templates/home.html、templates/work.html的頁尾加上「© 2026 羅國耕」，重新產生所有頁面
+- templates/home.html、templates/work.html的頁尾加上「© 2026 guogeng-lo」，重新產生所有頁面
 - AGENTS.md第2節的檔案結構加上LICENSE
 - validate.py結果：錯誤0個、警告0個
 - 誰做的：Claude依使用者的要求修改
